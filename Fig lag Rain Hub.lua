@@ -1,13 +1,13 @@
 repeat task.wait() until game:IsLoaded()
 local TablePlace = {7449423635,2753915549,4442272183}
 game:GetService("StarterGui"):SetCore("SendNotification",{
-	Title = "HDanh Hub", -- Required
+	Title = "Rain Hub", -- Required
 	Text = "Script Fix Lag", -- Required
 	Icon = "rbxassetid://100472177647993", -- Optional
 	Duration = 15
 })
 if table.find(TablePlace,game.PlaceId) then
-shared.LoaderTitle = "Đăng Ký Kênh Nopermc";
+shared.LoaderTitle = "Rain Hub 🌧️";
 shared.LoaderKeyFrames = {
     [1] = {
         1,
@@ -613,5 +613,5 @@ v5:Destroy();
 --         pcall(v422);
 --     end
 -- end);
-loadstring(game:HttpGet("https://raw.githubusercontent.com/hdanhhub/hdanhhub/refs/heads/main/Fix-Lag.lua.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/HCROBLOX/Rain-Hub-Banana/refs/heads/main/fix%20lag%20Rain%20Hub.lua.txt"))()
 end
